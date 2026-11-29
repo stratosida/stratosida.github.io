@@ -1,5 +1,5 @@
 ---
-title: "SAPI Expanded Checklist"
+title: "SAPI Expanded Checklist v. 1.01"
 subtitle: "Statistical Analysis Plan with Initial data analysis for observational studies"
 format: html
 editor: visual
@@ -124,17 +124,23 @@ editor: visual
 
 -   Describe methods for model development, e.g. selection of variables and their functional form
 
+-   If missing data are expected, describe how this will be handled with details about any imputation or augmentation method
+
+-   If measurement errors are expected, describe how they will be addressed.
+
 -   Specify planned subgroup analyses, if applicable
 
 -   Describe any further aspects of analysis that are relevant for full reproducibility
 
-**5.3 Assumptions and diagnostics:** State any statistical assumptions and diagnostics for each analysis. Specify all measures and diagnostics used to evaluate statistical assumptions and appropriateness of analyses, including graphical tools
+**5.3 Assumptions and diagnostics:** State any statistical assumptions and diagnostics for each analysis. 
+
+-   Specify all measures and diagnostics used to evaluate statistical assumptions and appropriateness of analyses, including graphical tools
 
 -   Specify all measures used to evaluate model performance, if applicable 
 
--   If missing data are expected, describe how this will be handled with details about any imputation or augmentation method
+-   Specify any assumptions about missing data
 
--   If measurement errors are expected, describe how they will be addressed.
+-   Specify any assumptions about measurement errors
 
 -   Specify planned sensitivity analyses, if applicable
 

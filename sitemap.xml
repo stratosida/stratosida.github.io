@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://stratosida.github.io/about.html</loc>
-    <lastmod>2026-11-29T01:14:48.725Z</lastmod>
-  </url>
-  <url>
     <loc>https://stratosida.github.io/sapi.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/sapi-statement.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
   <url>
-    <loc>https://stratosida.github.io/assets/sapi.html</loc>
-    <lastmod>2026-11-29T01:14:48.734Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stratosida.github.io/activities.html</loc>
-    <lastmod>2026-11-29T01:14:48.725Z</lastmod>
+    <loc>https://stratosida.github.io/about.html</loc>
+    <lastmod>2026-11-29T01:18:54.845Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/resources.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/members.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/papers.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/glossary.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stratosida.github.io/assets/sapi.html</loc>
+    <lastmod>2026-11-29T01:18:54.853Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stratosida.github.io/activities.html</loc>
+    <lastmod>2026-11-29T01:18:54.845Z</lastmod>
   </url>
   <url>
     <loc>https://stratosida.github.io/index.html</loc>
-    <lastmod>2026-11-29T01:14:48.735Z</lastmod>
+    <lastmod>2026-11-29T01:18:54.854Z</lastmod>
   </url>
 </urlset>
